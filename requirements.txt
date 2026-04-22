@@ -1,0 +1,6 @@
+# Markdown Formatter 依赖
+# 本项目使用Python标准库，无需额外安装包
+
+# 可选：如果需要更高级的Markdown解析，可以添加以下依赖
+# markdown>=3.0
+# mistune>=2.0
